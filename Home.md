@@ -16,6 +16,7 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 ## Features
 
 - **Application Tracking**: Manage your job applications and monitor their statuses.
+- **Leads Tracking**: Manage job leads and their progress/conversion to an actual job application.
 - **Interview Preparation**: Compile notes, questions, and resources.
 - **Analytics Dashboard**: Gain insights into your job search progress.
 
